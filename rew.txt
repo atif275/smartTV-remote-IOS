@@ -1,0 +1,222 @@
+screen casting
+photo ios gallery casting
+youtube casting
+
+
+remote types:
+    - roku
+    - samsung
+    - google
+    - Sony
+    - LG
+    - Xomi for Banner
+
+Include all in the banner images and title
+
+-  (feature list):
+    - Discovery connection    roku : done ,  
+    - volume controls  android: done
+    - navigation roku done , android: done
+    - playback controls roku done , android: done
+    - direct oot apps triggrers roku done ( youtube , netflix, prime appletv, pflix) and channels
+    - keyboard interface (done) 
+    ---------------------------------------- 
+d 1)- Discovery connection android: apr 8 . (done)
+d 2)     - group connection: apr 8 . (done)
+d 3)     - multi device synchronization (allow user to cast the same content to multiple devices/screens at once).(can have a group connection to control multiple device with a single remote ) apr 8 .
+d 4)     - youtube casting android. apr 9 (done)
+h 5)     - web browser casting (movie link) android apr 9
+6)     - Third Party casting (Google Drive, Dropbox, Google Photos, OneDrive, ...)
+7)     - allow multiple users to contribute to a shared casting queue (
+        will have a brodcasting mechanism which will also shared casting queue to sync , multiple devices can control queue at a time and should brodcast realtime changes,queue can have a datastructure to store types of casting including link casting, local vidoe,/image casting , youtube casting )) apr 11,14
+8)     - youtube casting Roku. 
+9)     - gallery (audio+video+image) casting Roku .
+10)     - web browser casting (movie link) Roku .
+
+     
+11)     - Keypad for mouse events
+    ---------------------------------------- 
+    - casting
+12)        - multi device synchronization (allow user to cast the same content to multiple devices/screens at once).(can have a group connection to control multiple device with a single remote )
+13)        - screen casting
+14)        - gallery (audio+video+image) casting android done
+15)        * - youtube casting
+16)        - web browser casting (movie link)
+17)        - allow multiple users to contribute to a shared casting queue (
+        will have a brodcasting mechanism which will also shared casting queue to sync , multiple devices can control queue at a time and should brodcast realtime changes, 
+        queue can have a datastructure to store types of casting including link casting, local vidoe,/image casting , youtube casting ))
+18)        - schedule Queue Casting
+        - voice controlled casting Assistant.
+        * - Third Party casting (Google Drive, Dropbox, Google Photos, OneDrive, ...)   
+
+        
+        
+        - cross platform content Aggregation
+        - multi casting on a same devive simultaneously. ( This could be main distingwish feature for a banner and for app review approval )
+     
+        - cross platform content Aggregation
+
+priorty list:
+link casting
+image casting
+video casting
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Unique Casting Features for Android TV Remote App
+
+Here are some innovative casting ideas that could make your Android TV remote app stand out:
+
+## 1. Multi-Device Synchronized Casting
+- **Concept**: Allow users to cast the same content to multiple TVs/devices simultaneously
+- **Use Case**: Perfect for large homes or venues where you want the same content playing in different rooms
+- **Unique Angle**: Include synchronization controls to ensure all devices play at exactly the same timestamp
+
+## 2. Content Handoff & Follow Me
+- **Concept**: Seamlessly transfer content from one TV to another as users move around their home
+- **How it Works**: Uses proximity detection (Bluetooth/WiFi signal strength) to detect which room the user is in
+- **Experience**: User walks from living room to bedroom, and their show automatically transfers to the bedroom TV
+
+## 3. Collaborative Playlist Creation
+- **Concept**: Allow multiple users to contribute to a shared casting queue
+- **Social Element**: Friends at a gathering can add videos/music to a shared playlist via their own devices
+- **Democratic Controls**: Include voting features to skip content or prioritize certain items in the queue
+
+## 4. Picture-in-Picture Casting
+- **Concept**: Cast multiple content sources simultaneously to different sections of the screen
+- **Use Cases**: Watch sports while keeping news in a corner, or monitor security cameras while watching a movie
+- **Control**: Provide intuitive resize/reposition controls for each content source
+
+## 5. Smart Content Adaptation
+- **Concept**: Automatically optimize content based on the capabilities of the target device
+- **Features**: Adjust resolution, aspect ratio, and audio settings based on the specific TV model
+- **Accessibility**: Include options to enhance visibility (larger subtitles, higher contrast) for elderly or visually impaired users
+
+## 6. Contextual Casting
+- **Concept**: Suggest content to cast based on time of day, who's in the room, or current events
+- **Integration**: Connect with smart home sensors to detect occupancy and adjust recommendations
+- **Examples**: Morning news during breakfast, kids' content when children are detected, ambient nature scenes when relaxing
+
+## 7. Cast & Annotate
+- **Concept**: Allow users to draw or add text overlays to the content being cast
+- **Use Cases**: Sports analysis, educational presentations, collaborative brainstorming
+- **Interactive**: Multiple users could annotate simultaneously from their devices
+
+## 8. Voice-Controlled Casting Assistant
+- **Concept**: Natural language interface for finding and casting content
+- **Beyond Basics**: Not just "Cast Netflix," but complex queries like "Find that documentary about penguins we watched last month and cast it to the bedroom TV"
+- **Personalization**: Learn user preferences over time for better recommendations
+
+## 9. Casting Zones & Schedules
+- **Concept**: Set up automated casting schedules for different areas of your home
+- **Examples**: Morning news in the kitchen at 7am, relaxing music in the living room at 6pm
+- **Integration**: Tie into smart home routines (casting starts when lights dim, etc.)
+
+## 10. Cross-Platform Content Aggregation
+- **Concept**: Search across all streaming services at once to find content to cast
+- **Universal Watchlist**: Save favorites regardless of which service they're on
+- **Smart Recommendations**: "You liked this on Netflix, here's something similar on Disney+ you might enjoy"
+
+
+```
+:status: 200
+x-powered-by: Express
+content-type: text/html; charset=utf-8
+content-length: 2282
+etag: W/"8ea-3Y9uCzpcnOjvhtafBhKtml663ss"
+date: Wed, 09 Apr 2025 20:21:32 GMT
+via: 1.1 google
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+
+{
+    "FilterList" : ["recaptcha","pubads", "doubleclick","addthis", "blob:", "vidazoo","cpay.world", "methstreams.click","vdo.ai","video000.s3.amazonaws.com","https://skyfire.vimeocdn.com/1651291226","video_short.mp4","v.predovic.net", "ackcdn.net", "trafficfactory.biz","blank.mp4", "bobbyrussell.xyz","prmbw.com","urekamedia"],
+    
+    "SpamLinkList": ["orthitepetrous","dexchangeinc.com","iwanttodeliver.com","opoxv.com","vk.com","pdvacde.com","prmbw.com",],
+    
+    "iPhoneAllowedDomains" : [ "vimeo", "news.sky","soundcloud", "veoh"],
+    
+    "iPadAllowedDomains" : ["twitch", "news.sky" , "vimeo", "soundcloud", "veoh"],
+    
+    "alwaysProxyChecklist" : ["contentlive", "ttvnw","skyfire" , "yt_live_broadcast"],
+
+    
+    "Tiles":
+    [
+        {
+            "name": "Browse & Cast",
+            "icon": "browser",
+            "storyboard": "Browser",
+            "vc": "browser",
+            "desc": "Cast from web",
+            "type": "local"
+        },
+        {
+            "name": "Youtube",
+            "icon": "youtube",
+            "storyboard": "Browser",
+            "vc": "browser",
+            "desc": "Cast from Youtube",
+            "type": "local"
+        },
+        {
+            "name": "Screen Mirror",
+            "icon": "mirroring",
+            "storyboard": "Main",
+            "vc": "mirroring",
+            "desc": "Mirror screen on TV",
+            "type": "local"
+            
+        },
+        {
+            "name": "Photos & Videos",
+            "icon": "photos",
+            "storyboard": "Media",
+            "vc": "Media",
+            "desc": "Cast Photos",
+            "type": "local"
+        },
+        {
+            "name": "Music",
+            "icon": "music",
+            "desc": "Cast Music",
+            "storyboard": "Main",
+            "vc": "music",
+            "type": "local"
+        },
+        {
+            "name": "Live Camera",
+            "icon": "camera",
+            "desc": "Cast Live Camera",
+            "storyboard": "Main",
+            "vc": "camera",
+            "type": "local"
+        },
+        {
+            "name": "Cast from PC",
+            "icon": "files",
+            "desc": "Cast from Network",
+            "storyboard": "Main",
+            "vc": "files",
+            "type": "local"
+        }
+    ]
+}
+```

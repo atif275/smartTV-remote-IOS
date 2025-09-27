@@ -1,0 +1,26 @@
+PODS:
+  - GCDWebServer (3.5.4):
+    - GCDWebServer/Core (= 3.5.4)
+  - GCDWebServer/Core (3.5.4)
+  - google-cast-sdk (4.8.3):
+    - Protobuf (~> 3.13)
+  - Protobuf (3.29.3)
+
+DEPENDENCIES:
+  - GCDWebServer
+  - google-cast-sdk
+
+SPEC REPOS:
+  trunk:
+    - GCDWebServer
+    - google-cast-sdk
+    - Protobuf
+
+SPEC CHECKSUMS:
+  GCDWebServer: 2c156a56c8226e2d5c0c3f208a3621ccffbe3ce4
+  google-cast-sdk: 1fb6724e94cc5ff23b359176e0cf6360586bb97a
+  Protobuf: e2de96d939c642ce8da186343ff8929b35223212
+
+PODFILE CHECKSUM: 05cb5199e14de799227443b3ff0a292d6543e7c7
+
+COCOAPODS: 1.16.2

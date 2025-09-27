@@ -1,0 +1,761 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		761EF5BED20DAEDA96EED70F /* Pods_Demo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 923645016E886B027477A294 /* Pods_Demo.framework */; };
+		891A73012DAD644F00101491 /* GroupCastingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 891A73002DAD644F00101491 /* GroupCastingViewController.swift */; };
+		8946CE542D84B9E100F8A3CD /* cert.der in Resources */ = {isa = PBXBuildFile; fileRef = 8903EABD2D84AF550045EADC /* cert.der */; };
+		8946CE552D84B9E100F8A3CD /* cert.p12 in Resources */ = {isa = PBXBuildFile; fileRef = 8903EABC2D84AF550045EADC /* cert.p12 */; };
+		896E031B2DE4E3EC0003D9A7 /* SharedQueueViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896E031A2DE4E3EC0003D9A7 /* SharedQueueViewController.swift */; };
+		8987396B2D84AE3400650DE9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C591B9742AE1CEEE00A50131 /* Assets.xcassets */; };
+		899B2AAA2DE5ED9500FBB8D8 /* CastingConnectionModelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899B2AA92DE5ED9500FBB8D8 /* CastingConnectionModelViewController.swift */; };
+		899B2AAC2DE5F5BB00FBB8D8 /* CastingConnectionModelViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899B2AAB2DE5F5BB00FBB8D8 /* CastingConnectionModelViewController.swift */; };
+		899F46012DA44E32003A0059 /* AndroidTVDeviceDiscoveryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F46002DA44E32003A0059 /* AndroidTVDeviceDiscoveryViewController.swift */; };
+		899F46032DA569FB003A0059 /* GroupConnectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F46022DA569FB003A0059 /* GroupConnectionViewController.swift */; };
+		899F46052DA5866A003A0059 /* LinkCastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F46042DA5866A003A0059 /* LinkCastViewController.swift */; };
+		899F460A2DA59056003A0059 /* WebBrowserViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F46092DA59056003A0059 /* WebBrowserViewController.swift */; };
+		899F460B2DA59056003A0059 /* BrowseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F46082DA59056003A0059 /* BrowseViewController.swift */; };
+		899F460D2DA591AA003A0059 /* LinkInputViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899F460C2DA591AA003A0059 /* LinkInputViewController.swift */; };
+		89AF0D022D84C8090083E14D /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AF0D012D84C8090083E14D /* UIComponents.swift */; };
+		89AF0D032D84C8090083E14D /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AF0CFE2D84C8090083E14D /* MainTabBarController.swift */; };
+		89AF0D042D84C8090083E14D /* AppsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AF0CFD2D84C8090083E14D /* AppsViewController.swift */; };
+		89AF0D052D84C8090083E14D /* RemoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AF0CFF2D84C8090083E14D /* RemoteViewController.swift */; };
+		89AF0D062D84C8090083E14D /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89AF0D002D84C8090083E14D /* SettingsViewController.swift */; };
+		89D7D60E2D887CC40006F7B1 /* HelpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6092D887CC40006F7B1 /* HelpViewController.swift */; };
+		89D7D60F2D887CC40006F7B1 /* RokuSettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D60C2D887CC40006F7B1 /* RokuSettingsViewController.swift */; };
+		89D7D6102D887CC40006F7B1 /* DeviceSelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6082D887CC40006F7B1 /* DeviceSelectionViewController.swift */; };
+		89D7D6112D887CC40006F7B1 /* RokuChannelsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D60A2D887CC40006F7B1 /* RokuChannelsViewController.swift */; };
+		89D7D6122D887CC40006F7B1 /* RokuRemoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D60B2D887CC40006F7B1 /* RokuRemoteViewController.swift */; };
+		89D7D6132D887CC40006F7B1 /* RokuTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D60D2D887CC40006F7B1 /* RokuTabBarController.swift */; };
+		89D7D6182D8888D50006F7B1 /* RokuDeviceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6162D8888D50006F7B1 /* RokuDeviceManager.swift */; };
+		89D7D6192D8888D50006F7B1 /* RokuDeviceDiscoveryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6152D8888D50006F7B1 /* RokuDeviceDiscoveryViewController.swift */; };
+		89D7D61A2D8888D50006F7B1 /* RokuKeypress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6172D8888D50006F7B1 /* RokuKeypress.swift */; };
+		89D7D61B2D8888D50006F7B1 /* RokuDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6142D8888D50006F7B1 /* RokuDevice.swift */; };
+		89D7D61E2D8890190006F7B1 /* UIColor+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D61D2D8890190006F7B1 /* UIColor+Extensions.swift */; };
+		89D7D61F2D8890190006F7B1 /* RokuAppsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D61C2D8890190006F7B1 /* RokuAppsViewController.swift */; };
+		89D7D6212D889B270006F7B1 /* RokuKeyboardOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6202D889B270006F7B1 /* RokuKeyboardOverlay.swift */; };
+		89D7D6232D88B9C10006F7B1 /* RokuGalleryCastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6222D88B9C10006F7B1 /* RokuGalleryCastViewController.swift */; };
+		89D7D6252D88BB930006F7B1 /* RokuGalleryCastManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D7D6242D88BB930006F7B1 /* RokuGalleryCastManager.swift */; };
+		89DCE42C2D8ADDB200DCF780 /* AndroidTVGalleryCastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DCE4292D8ADDB200DCF780 /* AndroidTVGalleryCastViewController.swift */; };
+		89DCE42D2D8ADDB200DCF780 /* AndroidTVRemoteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DCE42A2D8ADDB200DCF780 /* AndroidTVRemoteViewController.swift */; };
+		89DCE4332D8AF2D200DCF780 /* AndroidTVCastManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DCE4322D8AF2D200DCF780 /* AndroidTVCastManager.swift */; };
+		89DCE4362D8B2D8100DCF780 /* GoogleCastViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DCE4342D8B2D8100DCF780 /* GoogleCastViewController.swift */; };
+		89DCE4372D8B2D8100DCF780 /* MediaQueueManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DCE4352D8B2D8100DCF780 /* MediaQueueManager.swift */; };
+		B6282E752D5E18A600BA8C1A /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6282E742D5E18A600BA8C1A /* Colors.swift */; };
+		B6282E7C2D5E1E6D00BA8C1A /* ConnectionAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6282E782D5E1E6D00BA8C1A /* ConnectionAlert.swift */; };
+		B6282E7D2D5E1E6D00BA8C1A /* ThemeToggleButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6282E792D5E1E6D00BA8C1A /* ThemeToggleButton.swift */; };
+		B6282E822D5E339B00BA8C1A /* KeypadOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6282E802D5E339B00BA8C1A /* KeypadOverlay.swift */; };
+		B6282E832D5E339B00BA8C1A /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6282E812D5E339B00BA8C1A /* Notifications.swift */; };
+		C591B96C2AE1CEED00A50131 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B96B2AE1CEED00A50131 /* AppDelegate.swift */; };
+		C591B96E2AE1CEED00A50131 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B96D2AE1CEED00A50131 /* SceneDelegate.swift */; };
+		C591B9702AE1CEED00A50131 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B96F2AE1CEED00A50131 /* ViewController.swift */; };
+		C591B9802AE2356800A50131 /* RemoteTVManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B97F2AE2356800A50131 /* RemoteTVManager.swift */; };
+		C591B9B82AE23C7A00A50131 /* Errors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B12AE23C7A00A50131 /* Errors.swift */; };
+		C591B9B92AE23C7A00A50131 /* TLSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B22AE23C7A00A50131 /* TLSManager.swift */; };
+		C591B9BA2AE23C7A00A50131 /* PairingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B32AE23C7A00A50131 /* PairingManager.swift */; };
+		C591B9BB2AE23C7A00A50131 /* CryptoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B42AE23C7A00A50131 /* CryptoManager.swift */; };
+		C591B9BD2AE23C7A00A50131 /* CertManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B62AE23C7A00A50131 /* CertManager.swift */; };
+		C591B9BE2AE23C7A00A50131 /* RemoteManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9B72AE23C7A00A50131 /* RemoteManager.swift */; };
+		C591B9C12AE23CA300A50131 /* RequestDataProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C02AE23CA300A50131 /* RequestDataProtocol.swift */; };
+		C591B9C82AE23CBE00A50131 /* Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C32AE23CBE00A50131 /* Configuration.swift */; };
+		C591B9C92AE23CBE00A50131 /* Option.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C42AE23CBE00A50131 /* Option.swift */; };
+		C591B9CA2AE23CBE00A50131 /* Pairing.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C52AE23CBE00A50131 /* Pairing.swift */; };
+		C591B9CB2AE23CBE00A50131 /* PairingNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C62AE23CBE00A50131 /* PairingNetwork.swift */; };
+		C591B9CC2AE23CBE00A50131 /* Secret.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9C72AE23CBE00A50131 /* Secret.swift */; };
+		C591B9D32AE23CD600A50131 /* CommandNetwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9CE2AE23CD600A50131 /* CommandNetwork.swift */; };
+		C591B9D42AE23CD600A50131 /* Ping.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9CF2AE23CD600A50131 /* Ping.swift */; };
+		C591B9D52AE23CD600A50131 /* SecodConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9D02AE23CD600A50131 /* SecodConfiguration.swift */; };
+		C591B9D62AE23CD600A50131 /* SecondConfigurationResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9D12AE23CD600A50131 /* SecondConfigurationResponse.swift */; };
+		C591B9D72AE23CD600A50131 /* AndroidTVConfigurationMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C591B9D22AE23CD600A50131 /* AndroidTVConfigurationMessage.swift */; };
+		C5B25B4D2AFBCCCC00BE8743 /* Direction.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B25B492AFBCCCC00BE8743 /* Direction.swift */; };
+		C5B25B4E2AFBCCCC00BE8743 /* Key.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B25B4A2AFBCCCC00BE8743 /* Key.swift */; };
+		C5B25B4F2AFBCCCC00BE8743 /* DeepLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B25B4B2AFBCCCC00BE8743 /* DeepLink.swift */; };
+		C5B25B502AFBCCCC00BE8743 /* KeyPress.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B25B4C2AFBCCCC00BE8743 /* KeyPress.swift */; };
+		C5D3739F2AE2EE4500BE7F37 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5D3739E2AE2EE4500BE7F37 /* Views.swift */; };
+		C5E26BD62B2025D4007D7E08 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E26BD42B2025D4007D7E08 /* Result.swift */; };
+		C5E26BD72B2025D4007D7E08 /* Logger.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E26BD52B2025D4007D7E08 /* Logger.swift */; };
+		C5E26BDB2B2F33A6007D7E08 /* Decoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E26BD92B2F33A6007D7E08 /* Decoder.swift */; };
+		C5E26BDC2B2F33A6007D7E08 /* Encoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E26BDA2B2F33A6007D7E08 /* Encoder.swift */; };
+		C5EFFD182B0B9B0B00B35F8B /* VolumeLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5EFFD172B0B9B0B00B35F8B /* VolumeLevel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		098193710DD40529B99429CE /* Pods-Demo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Demo.debug.xcconfig"; path = "Target Support Files/Pods-Demo/Pods-Demo.debug.xcconfig"; sourceTree = "<group>"; };
+		55BB45D092F76FCC1A2161BC /* Pods-Demo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Demo.release.xcconfig"; path = "Target Support Files/Pods-Demo/Pods-Demo.release.xcconfig"; sourceTree = "<group>"; };
+		8903EABC2D84AF550045EADC /* cert.p12 */ = {isa = PBXFileReference; lastKnownFileType = file; name = cert.p12; path = Demo/cert.p12; sourceTree = "<group>"; };
+		8903EABD2D84AF550045EADC /* cert.der */ = {isa = PBXFileReference; lastKnownFileType = text; name = cert.der; path = Demo/cert.der; sourceTree = "<group>"; };
+		891A73002DAD644F00101491 /* GroupCastingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupCastingViewController.swift; sourceTree = "<group>"; };
+		896E031A2DE4E3EC0003D9A7 /* SharedQueueViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedQueueViewController.swift; sourceTree = "<group>"; };
+		899B2AA92DE5ED9500FBB8D8 /* CastingConnectionModelViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastingConnectionModelViewController.swift; sourceTree = "<group>"; };
+		899B2AAB2DE5F5BB00FBB8D8 /* CastingConnectionModelViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CastingConnectionModelViewController.swift; sourceTree = "<group>"; };
+		899F46002DA44E32003A0059 /* AndroidTVDeviceDiscoveryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVDeviceDiscoveryViewController.swift; sourceTree = "<group>"; };
+		899F46022DA569FB003A0059 /* GroupConnectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupConnectionViewController.swift; sourceTree = "<group>"; };
+		899F46042DA5866A003A0059 /* LinkCastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkCastViewController.swift; sourceTree = "<group>"; };
+		899F46082DA59056003A0059 /* BrowseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseViewController.swift; sourceTree = "<group>"; };
+		899F46092DA59056003A0059 /* WebBrowserViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebBrowserViewController.swift; sourceTree = "<group>"; };
+		899F460C2DA591AA003A0059 /* LinkInputViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkInputViewController.swift; sourceTree = "<group>"; };
+		89AF0CFD2D84C8090083E14D /* AppsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppsViewController.swift; sourceTree = "<group>"; };
+		89AF0CFE2D84C8090083E14D /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		89AF0CFF2D84C8090083E14D /* RemoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteViewController.swift; sourceTree = "<group>"; };
+		89AF0D002D84C8090083E14D /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		89AF0D012D84C8090083E14D /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		89D7D6082D887CC40006F7B1 /* DeviceSelectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSelectionViewController.swift; sourceTree = "<group>"; };
+		89D7D6092D887CC40006F7B1 /* HelpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpViewController.swift; sourceTree = "<group>"; };
+		89D7D60A2D887CC40006F7B1 /* RokuChannelsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuChannelsViewController.swift; sourceTree = "<group>"; };
+		89D7D60B2D887CC40006F7B1 /* RokuRemoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuRemoteViewController.swift; sourceTree = "<group>"; };
+		89D7D60C2D887CC40006F7B1 /* RokuSettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuSettingsViewController.swift; sourceTree = "<group>"; };
+		89D7D60D2D887CC40006F7B1 /* RokuTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuTabBarController.swift; sourceTree = "<group>"; };
+		89D7D6142D8888D50006F7B1 /* RokuDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuDevice.swift; sourceTree = "<group>"; };
+		89D7D6152D8888D50006F7B1 /* RokuDeviceDiscoveryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuDeviceDiscoveryViewController.swift; sourceTree = "<group>"; };
+		89D7D6162D8888D50006F7B1 /* RokuDeviceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuDeviceManager.swift; sourceTree = "<group>"; };
+		89D7D6172D8888D50006F7B1 /* RokuKeypress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuKeypress.swift; sourceTree = "<group>"; };
+		89D7D61C2D8890190006F7B1 /* RokuAppsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuAppsViewController.swift; sourceTree = "<group>"; };
+		89D7D61D2D8890190006F7B1 /* UIColor+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIColor+Extensions.swift"; sourceTree = "<group>"; };
+		89D7D6202D889B270006F7B1 /* RokuKeyboardOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuKeyboardOverlay.swift; sourceTree = "<group>"; };
+		89D7D6222D88B9C10006F7B1 /* RokuGalleryCastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuGalleryCastViewController.swift; sourceTree = "<group>"; };
+		89D7D6242D88BB930006F7B1 /* RokuGalleryCastManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RokuGalleryCastManager.swift; sourceTree = "<group>"; };
+		89DCE4292D8ADDB200DCF780 /* AndroidTVGalleryCastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVGalleryCastViewController.swift; sourceTree = "<group>"; };
+		89DCE42A2D8ADDB200DCF780 /* AndroidTVRemoteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVRemoteViewController.swift; sourceTree = "<group>"; };
+		89DCE4322D8AF2D200DCF780 /* AndroidTVCastManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AndroidTVCastManager.swift; sourceTree = "<group>"; };
+		89DCE4342D8B2D8100DCF780 /* GoogleCastViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCastViewController.swift; sourceTree = "<group>"; };
+		89DCE4352D8B2D8100DCF780 /* MediaQueueManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaQueueManager.swift; sourceTree = "<group>"; };
+		923645016E886B027477A294 /* Pods_Demo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Demo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B6282E742D5E18A600BA8C1A /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		B6282E782D5E1E6D00BA8C1A /* ConnectionAlert.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConnectionAlert.swift; sourceTree = "<group>"; };
+		B6282E792D5E1E6D00BA8C1A /* ThemeToggleButton.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ThemeToggleButton.swift; sourceTree = "<group>"; };
+		B6282E802D5E339B00BA8C1A /* KeypadOverlay.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = KeypadOverlay.swift; sourceTree = "<group>"; };
+		B6282E812D5E339B00BA8C1A /* Notifications.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		C591B9682AE1CEED00A50131 /* Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Demo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C591B96B2AE1CEED00A50131 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		C591B96D2AE1CEED00A50131 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		C591B96F2AE1CEED00A50131 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		C591B9742AE1CEEE00A50131 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C591B9792AE1CEEE00A50131 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C591B97F2AE2356800A50131 /* RemoteTVManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteTVManager.swift; sourceTree = "<group>"; };
+		C591B9B12AE23C7A00A50131 /* Errors.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Errors.swift; path = ../../../Sources/AndroidTVRemoteControl/Errors.swift; sourceTree = "<group>"; };
+		C591B9B22AE23C7A00A50131 /* TLSManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = TLSManager.swift; path = ../../../Sources/AndroidTVRemoteControl/TLSManager.swift; sourceTree = "<group>"; };
+		C591B9B32AE23C7A00A50131 /* PairingManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = PairingManager.swift; path = ../../../Sources/AndroidTVRemoteControl/PairingManager.swift; sourceTree = "<group>"; };
+		C591B9B42AE23C7A00A50131 /* CryptoManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CryptoManager.swift; path = ../../../Sources/AndroidTVRemoteControl/CryptoManager.swift; sourceTree = "<group>"; };
+		C591B9B62AE23C7A00A50131 /* CertManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CertManager.swift; path = ../../../Sources/AndroidTVRemoteControl/CertManager.swift; sourceTree = "<group>"; };
+		C591B9B72AE23C7A00A50131 /* RemoteManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RemoteManager.swift; path = ../../../Sources/AndroidTVRemoteControl/RemoteManager.swift; sourceTree = "<group>"; };
+		C591B9C02AE23CA300A50131 /* RequestDataProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RequestDataProtocol.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/RequestDataProtocol.swift; sourceTree = "<group>"; };
+		C591B9C32AE23CBE00A50131 /* Configuration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Configuration.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/PairingNetwork/Configuration.swift; sourceTree = "<group>"; };
+		C591B9C42AE23CBE00A50131 /* Option.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Option.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/PairingNetwork/Option.swift; sourceTree = "<group>"; };
+		C591B9C52AE23CBE00A50131 /* Pairing.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Pairing.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/PairingNetwork/Pairing.swift; sourceTree = "<group>"; };
+		C591B9C62AE23CBE00A50131 /* PairingNetwork.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = PairingNetwork.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/PairingNetwork/PairingNetwork.swift; sourceTree = "<group>"; };
+		C591B9C72AE23CBE00A50131 /* Secret.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Secret.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/PairingNetwork/Secret.swift; sourceTree = "<group>"; };
+		C591B9CE2AE23CD600A50131 /* CommandNetwork.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = CommandNetwork.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/CommandNetwork.swift; sourceTree = "<group>"; };
+		C591B9CF2AE23CD600A50131 /* Ping.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Ping.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/Ping.swift; sourceTree = "<group>"; };
+		C591B9D02AE23CD600A50131 /* SecodConfiguration.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SecodConfiguration.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/SecodConfiguration.swift; sourceTree = "<group>"; };
+		C591B9D12AE23CD600A50131 /* SecondConfigurationResponse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SecondConfigurationResponse.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/SecondConfigurationResponse.swift; sourceTree = "<group>"; };
+		C591B9D22AE23CD600A50131 /* AndroidTVConfigurationMessage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = AndroidTVConfigurationMessage.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/AndroidTVConfigurationMessage.swift; sourceTree = "<group>"; };
+		C5B25B492AFBCCCC00BE8743 /* Direction.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Direction.swift; path = ../../../Sources/AndroidTVRemoteControl/Commands/Direction.swift; sourceTree = "<group>"; };
+		C5B25B4A2AFBCCCC00BE8743 /* Key.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Key.swift; path = ../../../Sources/AndroidTVRemoteControl/Commands/Key.swift; sourceTree = "<group>"; };
+		C5B25B4B2AFBCCCC00BE8743 /* DeepLink.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = DeepLink.swift; path = ../../../Sources/AndroidTVRemoteControl/Commands/DeepLink.swift; sourceTree = "<group>"; };
+		C5B25B4C2AFBCCCC00BE8743 /* KeyPress.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = KeyPress.swift; path = ../../../Sources/AndroidTVRemoteControl/Commands/KeyPress.swift; sourceTree = "<group>"; };
+		C5D3739E2AE2EE4500BE7F37 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		C5E26BD42B2025D4007D7E08 /* Result.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Result.swift; path = ../../../Sources/AndroidTVRemoteControl/misc/Result.swift; sourceTree = "<group>"; };
+		C5E26BD52B2025D4007D7E08 /* Logger.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Logger.swift; path = ../../../Sources/AndroidTVRemoteControl/misc/Logger.swift; sourceTree = "<group>"; };
+		C5E26BD92B2F33A6007D7E08 /* Decoder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Decoder.swift; path = ../../../Sources/AndroidTVRemoteControl/coding/Decoder.swift; sourceTree = "<group>"; };
+		C5E26BDA2B2F33A6007D7E08 /* Encoder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Encoder.swift; path = ../../../Sources/AndroidTVRemoteControl/coding/Encoder.swift; sourceTree = "<group>"; };
+		C5EFFD172B0B9B0B00B35F8B /* VolumeLevel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = VolumeLevel.swift; path = ../../../Sources/AndroidTVRemoteControl/Network/CommandNetwork/VolumeLevel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C591B9652AE1CEED00A50131 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				761EF5BED20DAEDA96EED70F /* Pods_Demo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6F19EDD8BE644BAD9D4DC296 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				098193710DD40529B99429CE /* Pods-Demo.debug.xcconfig */,
+				55BB45D092F76FCC1A2161BC /* Pods-Demo.release.xcconfig */,
+			);
+			name = Pods;
+			path = ../../Pods;
+			sourceTree = "<group>";
+		};
+		C591B95F2AE1CEED00A50131 = {
+			isa = PBXGroup;
+			children = (
+				8903EABD2D84AF550045EADC /* cert.der */,
+				8903EABC2D84AF550045EADC /* cert.p12 */,
+				C591B96A2AE1CEED00A50131 /* Demo */,
+				C591B9692AE1CEED00A50131 /* Products */,
+				6F19EDD8BE644BAD9D4DC296 /* Pods */,
+				F3A9BE1488F640706731FF0F /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		C591B9692AE1CEED00A50131 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C591B9682AE1CEED00A50131 /* Demo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C591B96A2AE1CEED00A50131 /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				899B2AAB2DE5F5BB00FBB8D8 /* CastingConnectionModelViewController.swift */,
+				899B2AA92DE5ED9500FBB8D8 /* CastingConnectionModelViewController.swift */,
+				896E031A2DE4E3EC0003D9A7 /* SharedQueueViewController.swift */,
+				891A73002DAD644F00101491 /* GroupCastingViewController.swift */,
+				899F460C2DA591AA003A0059 /* LinkInputViewController.swift */,
+				899F46082DA59056003A0059 /* BrowseViewController.swift */,
+				899F46092DA59056003A0059 /* WebBrowserViewController.swift */,
+				899F46042DA5866A003A0059 /* LinkCastViewController.swift */,
+				899F46022DA569FB003A0059 /* GroupConnectionViewController.swift */,
+				899F46002DA44E32003A0059 /* AndroidTVDeviceDiscoveryViewController.swift */,
+				89DCE4342D8B2D8100DCF780 /* GoogleCastViewController.swift */,
+				89DCE4352D8B2D8100DCF780 /* MediaQueueManager.swift */,
+				89DCE4322D8AF2D200DCF780 /* AndroidTVCastManager.swift */,
+				89DCE4292D8ADDB200DCF780 /* AndroidTVGalleryCastViewController.swift */,
+				89DCE42A2D8ADDB200DCF780 /* AndroidTVRemoteViewController.swift */,
+				89D7D6242D88BB930006F7B1 /* RokuGalleryCastManager.swift */,
+				89D7D6222D88B9C10006F7B1 /* RokuGalleryCastViewController.swift */,
+				89D7D6202D889B270006F7B1 /* RokuKeyboardOverlay.swift */,
+				89D7D61C2D8890190006F7B1 /* RokuAppsViewController.swift */,
+				89D7D61D2D8890190006F7B1 /* UIColor+Extensions.swift */,
+				89D7D6142D8888D50006F7B1 /* RokuDevice.swift */,
+				89D7D6152D8888D50006F7B1 /* RokuDeviceDiscoveryViewController.swift */,
+				89D7D6162D8888D50006F7B1 /* RokuDeviceManager.swift */,
+				89D7D6172D8888D50006F7B1 /* RokuKeypress.swift */,
+				89D7D6082D887CC40006F7B1 /* DeviceSelectionViewController.swift */,
+				89D7D6092D887CC40006F7B1 /* HelpViewController.swift */,
+				89D7D60A2D887CC40006F7B1 /* RokuChannelsViewController.swift */,
+				89D7D60B2D887CC40006F7B1 /* RokuRemoteViewController.swift */,
+				89D7D60C2D887CC40006F7B1 /* RokuSettingsViewController.swift */,
+				89D7D60D2D887CC40006F7B1 /* RokuTabBarController.swift */,
+				89AF0CFD2D84C8090083E14D /* AppsViewController.swift */,
+				89AF0CFE2D84C8090083E14D /* MainTabBarController.swift */,
+				89AF0CFF2D84C8090083E14D /* RemoteViewController.swift */,
+				89AF0D002D84C8090083E14D /* SettingsViewController.swift */,
+				89AF0D012D84C8090083E14D /* UIComponents.swift */,
+				B6282E802D5E339B00BA8C1A /* KeypadOverlay.swift */,
+				B6282E812D5E339B00BA8C1A /* Notifications.swift */,
+				B6282E782D5E1E6D00BA8C1A /* ConnectionAlert.swift */,
+				B6282E792D5E1E6D00BA8C1A /* ThemeToggleButton.swift */,
+				C591B9B02AE23C4700A50131 /* AndroidTVRemoteControl */,
+				C591B96B2AE1CEED00A50131 /* AppDelegate.swift */,
+				C591B96D2AE1CEED00A50131 /* SceneDelegate.swift */,
+				C5D3739E2AE2EE4500BE7F37 /* Views.swift */,
+				C591B96F2AE1CEED00A50131 /* ViewController.swift */,
+				C591B97F2AE2356800A50131 /* RemoteTVManager.swift */,
+				C591B9742AE1CEEE00A50131 /* Assets.xcassets */,
+				C591B9792AE1CEEE00A50131 /* Info.plist */,
+				B6282E742D5E18A600BA8C1A /* Colors.swift */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		C591B9B02AE23C4700A50131 /* AndroidTVRemoteControl */ = {
+			isa = PBXGroup;
+			children = (
+				C5E26BD82B2F3381007D7E08 /* coding */,
+				C5E26BD32B2025B2007D7E08 /* misc */,
+				C5B25B482AFBCCA700BE8743 /* Commands */,
+				C591B9BF2AE23C8D00A50131 /* Network */,
+				C591B9B62AE23C7A00A50131 /* CertManager.swift */,
+				C591B9B42AE23C7A00A50131 /* CryptoManager.swift */,
+				C591B9B12AE23C7A00A50131 /* Errors.swift */,
+				C591B9B32AE23C7A00A50131 /* PairingManager.swift */,
+				C591B9B72AE23C7A00A50131 /* RemoteManager.swift */,
+				C591B9B22AE23C7A00A50131 /* TLSManager.swift */,
+			);
+			name = AndroidTVRemoteControl;
+			sourceTree = "<group>";
+		};
+		C591B9BF2AE23C8D00A50131 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				C591B9CD2AE23CC100A50131 /* CommandNetwork */,
+				C591B9C22AE23CA700A50131 /* PairingNetwork */,
+				C591B9C02AE23CA300A50131 /* RequestDataProtocol.swift */,
+			);
+			name = Network;
+			sourceTree = "<group>";
+		};
+		C591B9C22AE23CA700A50131 /* PairingNetwork */ = {
+			isa = PBXGroup;
+			children = (
+				C591B9C32AE23CBE00A50131 /* Configuration.swift */,
+				C591B9C42AE23CBE00A50131 /* Option.swift */,
+				C591B9C52AE23CBE00A50131 /* Pairing.swift */,
+				C591B9C62AE23CBE00A50131 /* PairingNetwork.swift */,
+				C591B9C72AE23CBE00A50131 /* Secret.swift */,
+			);
+			name = PairingNetwork;
+			sourceTree = "<group>";
+		};
+		C591B9CD2AE23CC100A50131 /* CommandNetwork */ = {
+			isa = PBXGroup;
+			children = (
+				C5EFFD172B0B9B0B00B35F8B /* VolumeLevel.swift */,
+				C591B9D22AE23CD600A50131 /* AndroidTVConfigurationMessage.swift */,
+				C591B9CE2AE23CD600A50131 /* CommandNetwork.swift */,
+				C591B9CF2AE23CD600A50131 /* Ping.swift */,
+				C591B9D02AE23CD600A50131 /* SecodConfiguration.swift */,
+				C591B9D12AE23CD600A50131 /* SecondConfigurationResponse.swift */,
+			);
+			name = CommandNetwork;
+			sourceTree = "<group>";
+		};
+		C5B25B482AFBCCA700BE8743 /* Commands */ = {
+			isa = PBXGroup;
+			children = (
+				C5B25B4B2AFBCCCC00BE8743 /* DeepLink.swift */,
+				C5B25B492AFBCCCC00BE8743 /* Direction.swift */,
+				C5B25B4A2AFBCCCC00BE8743 /* Key.swift */,
+				C5B25B4C2AFBCCCC00BE8743 /* KeyPress.swift */,
+			);
+			name = Commands;
+			sourceTree = "<group>";
+		};
+		C5E26BD32B2025B2007D7E08 /* misc */ = {
+			isa = PBXGroup;
+			children = (
+				C5E26BD52B2025D4007D7E08 /* Logger.swift */,
+				C5E26BD42B2025D4007D7E08 /* Result.swift */,
+			);
+			name = misc;
+			sourceTree = "<group>";
+		};
+		C5E26BD82B2F3381007D7E08 /* coding */ = {
+			isa = PBXGroup;
+			children = (
+				C5E26BD92B2F33A6007D7E08 /* Decoder.swift */,
+				C5E26BDA2B2F33A6007D7E08 /* Encoder.swift */,
+			);
+			name = coding;
+			sourceTree = "<group>";
+		};
+		F3A9BE1488F640706731FF0F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				923645016E886B027477A294 /* Pods_Demo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C591B9672AE1CEED00A50131 /* Demo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C591B97C2AE1CEEE00A50131 /* Build configuration list for PBXNativeTarget "Demo" */;
+			buildPhases = (
+				8115F8FD223DAF6FA7AE7C7D /* [CP] Check Pods Manifest.lock */,
+				C591B9642AE1CEED00A50131 /* Sources */,
+				C591B9652AE1CEED00A50131 /* Frameworks */,
+				898739642D84ADCA00650DE9 /* Resources */,
+				7650F650273CBBA2A2956C7D /* [CP] Embed Pods Frameworks */,
+				C62F26F67983C4A5AEA3BD8A /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Demo;
+			productName = Demo;
+			productReference = C591B9682AE1CEED00A50131 /* Demo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C591B9602AE1CEED00A50131 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C591B9672AE1CEED00A50131 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = C591B9632AE1CEED00A50131 /* Build configuration list for PBXProject "Demo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C591B95F2AE1CEED00A50131;
+			productRefGroup = C591B9692AE1CEED00A50131 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C591B9672AE1CEED00A50131 /* Demo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		898739642D84ADCA00650DE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8946CE542D84B9E100F8A3CD /* cert.der in Resources */,
+				8946CE552D84B9E100F8A3CD /* cert.p12 in Resources */,
+				8987396B2D84AE3400650DE9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7650F650273CBBA2A2956C7D /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8115F8FD223DAF6FA7AE7C7D /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Demo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C62F26F67983C4A5AEA3BD8A /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C591B9642AE1CEED00A50131 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				891A73012DAD644F00101491 /* GroupCastingViewController.swift in Sources */,
+				89D7D6212D889B270006F7B1 /* RokuKeyboardOverlay.swift in Sources */,
+				C591B9D62AE23CD600A50131 /* SecondConfigurationResponse.swift in Sources */,
+				C591B9702AE1CEED00A50131 /* ViewController.swift in Sources */,
+				C5B25B4F2AFBCCCC00BE8743 /* DeepLink.swift in Sources */,
+				C591B9C92AE23CBE00A50131 /* Option.swift in Sources */,
+				899F46012DA44E32003A0059 /* AndroidTVDeviceDiscoveryViewController.swift in Sources */,
+				C5D3739F2AE2EE4500BE7F37 /* Views.swift in Sources */,
+				89D7D6252D88BB930006F7B1 /* RokuGalleryCastManager.swift in Sources */,
+				C5E26BD72B2025D4007D7E08 /* Logger.swift in Sources */,
+				C591B9CB2AE23CBE00A50131 /* PairingNetwork.swift in Sources */,
+				89D7D6232D88B9C10006F7B1 /* RokuGalleryCastViewController.swift in Sources */,
+				C591B9BE2AE23C7A00A50131 /* RemoteManager.swift in Sources */,
+				C591B9B92AE23C7A00A50131 /* TLSManager.swift in Sources */,
+				C591B9D32AE23CD600A50131 /* CommandNetwork.swift in Sources */,
+				896E031B2DE4E3EC0003D9A7 /* SharedQueueViewController.swift in Sources */,
+				C591B9CA2AE23CBE00A50131 /* Pairing.swift in Sources */,
+				899F46052DA5866A003A0059 /* LinkCastViewController.swift in Sources */,
+				899F46032DA569FB003A0059 /* GroupConnectionViewController.swift in Sources */,
+				89AF0D022D84C8090083E14D /* UIComponents.swift in Sources */,
+				89AF0D032D84C8090083E14D /* MainTabBarController.swift in Sources */,
+				899B2AAC2DE5F5BB00FBB8D8 /* CastingConnectionModelViewController.swift in Sources */,
+				89AF0D042D84C8090083E14D /* AppsViewController.swift in Sources */,
+				89AF0D052D84C8090083E14D /* RemoteViewController.swift in Sources */,
+				89AF0D062D84C8090083E14D /* SettingsViewController.swift in Sources */,
+				C5B25B502AFBCCCC00BE8743 /* KeyPress.swift in Sources */,
+				89DCE42C2D8ADDB200DCF780 /* AndroidTVGalleryCastViewController.swift in Sources */,
+				89DCE42D2D8ADDB200DCF780 /* AndroidTVRemoteViewController.swift in Sources */,
+				B6282E832D5E339B00BA8C1A /* Notifications.swift in Sources */,
+				C591B9D42AE23CD600A50131 /* Ping.swift in Sources */,
+				89D7D60E2D887CC40006F7B1 /* HelpViewController.swift in Sources */,
+				89D7D60F2D887CC40006F7B1 /* RokuSettingsViewController.swift in Sources */,
+				89D7D6102D887CC40006F7B1 /* DeviceSelectionViewController.swift in Sources */,
+				89D7D6112D887CC40006F7B1 /* RokuChannelsViewController.swift in Sources */,
+				89D7D6122D887CC40006F7B1 /* RokuRemoteViewController.swift in Sources */,
+				89D7D6132D887CC40006F7B1 /* RokuTabBarController.swift in Sources */,
+				B6282E7C2D5E1E6D00BA8C1A /* ConnectionAlert.swift in Sources */,
+				C5B25B4D2AFBCCCC00BE8743 /* Direction.swift in Sources */,
+				C591B9BB2AE23C7A00A50131 /* CryptoManager.swift in Sources */,
+				C591B9C12AE23CA300A50131 /* RequestDataProtocol.swift in Sources */,
+				C591B9B82AE23C7A00A50131 /* Errors.swift in Sources */,
+				C591B9CC2AE23CBE00A50131 /* Secret.swift in Sources */,
+				C5B25B4E2AFBCCCC00BE8743 /* Key.swift in Sources */,
+				C591B9D52AE23CD600A50131 /* SecodConfiguration.swift in Sources */,
+				B6282E7D2D5E1E6D00BA8C1A /* ThemeToggleButton.swift in Sources */,
+				C591B9C82AE23CBE00A50131 /* Configuration.swift in Sources */,
+				C591B9D72AE23CD600A50131 /* AndroidTVConfigurationMessage.swift in Sources */,
+				C591B9BD2AE23C7A00A50131 /* CertManager.swift in Sources */,
+				89DCE4362D8B2D8100DCF780 /* GoogleCastViewController.swift in Sources */,
+				89DCE4372D8B2D8100DCF780 /* MediaQueueManager.swift in Sources */,
+				899F460D2DA591AA003A0059 /* LinkInputViewController.swift in Sources */,
+				C5E26BDC2B2F33A6007D7E08 /* Encoder.swift in Sources */,
+				89D7D61E2D8890190006F7B1 /* UIColor+Extensions.swift in Sources */,
+				89D7D61F2D8890190006F7B1 /* RokuAppsViewController.swift in Sources */,
+				C591B9BA2AE23C7A00A50131 /* PairingManager.swift in Sources */,
+				B6282E752D5E18A600BA8C1A /* Colors.swift in Sources */,
+				89D7D6182D8888D50006F7B1 /* RokuDeviceManager.swift in Sources */,
+				89D7D6192D8888D50006F7B1 /* RokuDeviceDiscoveryViewController.swift in Sources */,
+				89D7D61A2D8888D50006F7B1 /* RokuKeypress.swift in Sources */,
+				899B2AAA2DE5ED9500FBB8D8 /* CastingConnectionModelViewController.swift in Sources */,
+				89DCE4332D8AF2D200DCF780 /* AndroidTVCastManager.swift in Sources */,
+				89D7D61B2D8888D50006F7B1 /* RokuDevice.swift in Sources */,
+				B6282E822D5E339B00BA8C1A /* KeypadOverlay.swift in Sources */,
+				899F460A2DA59056003A0059 /* WebBrowserViewController.swift in Sources */,
+				899F460B2DA59056003A0059 /* BrowseViewController.swift in Sources */,
+				C5E26BD62B2025D4007D7E08 /* Result.swift in Sources */,
+				C5EFFD182B0B9B0B00B35F8B /* VolumeLevel.swift in Sources */,
+				C591B9802AE2356800A50131 /* RemoteTVManager.swift in Sources */,
+				C591B96C2AE1CEED00A50131 /* AppDelegate.swift in Sources */,
+				C5E26BDB2B2F33A6007D7E08 /* Decoder.swift in Sources */,
+				C591B96E2AE1CEED00A50131 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C591B97A2AE1CEEE00A50131 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C591B97B2AE1CEEE00A50131 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C591B97D2AE1CEEE00A50131 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 098193710DD40529B99429CE /* Pods-Demo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7DRANGQLYS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Demo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AndroidTVRemoteControlatif27516515.Demo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C591B97E2AE1CEEE00A50131 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 55BB45D092F76FCC1A2161BC /* Pods-Demo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7DRANGQLYS;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Demo/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = AndroidTVRemoteControlatif27516515.Demo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C591B9632AE1CEED00A50131 /* Build configuration list for PBXProject "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C591B97A2AE1CEEE00A50131 /* Debug */,
+				C591B97B2AE1CEEE00A50131 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C591B97C2AE1CEEE00A50131 /* Build configuration list for PBXNativeTarget "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C591B97D2AE1CEEE00A50131 /* Debug */,
+				C591B97E2AE1CEEE00A50131 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C591B9602AE1CEED00A50131 /* Project object */;
+}
